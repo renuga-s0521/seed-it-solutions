@@ -4,24 +4,26 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-1%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-0-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-2%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-0-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 1 solution
+- **JAVA**: 2 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) |
 | 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (1 Problem)</b></summary>
+<summary><b>Level 1 (2 Problems)</b></summary>
 
 - [Q0.28 — Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) `Easy` · java
+- [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/General/Q0.43-student-pass-or-fail-status) `Easy` · java
 
 </details>
 

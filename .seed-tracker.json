@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides",
       "lastSolvedAt": "2026-12-19T00:43:06.981Z"
+    },
+    "Q0.45": {
+      "questionId": "Q0.45",
+      "title": "Check Vowel or Consonant",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
+      "lastSolvedAt": "2026-12-19T00:43:16.042Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T00:43:06.981Z"
+  "lastSynced": "2026-12-19T00:43:16.043Z"
 }

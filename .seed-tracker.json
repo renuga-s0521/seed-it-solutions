@@ -209,9 +209,9 @@
       "folderPath": "Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence",
       "lastSolvedAt": "2026-12-28T15:34:11.050Z"
     },
-    "Q0.174": {
-      "questionId": "Q0.174",
-      "title": "Find Maximum Digit in a Number",
+    "Q0.233": {
+      "questionId": "Q0.233",
+      "title": "Count Elements Greater Than All Prior Elements",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -219,10 +219,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
-      "lastSolvedAt": "2026-12-29T14:21:24.582Z"
+      "folderPath": "Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements",
+      "lastSolvedAt": "2026-12-29T14:21:26.067Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T14:21:24.582Z"
+  "lastSynced": "2026-12-29T14:21:26.067Z"
 }
